@@ -13,7 +13,7 @@
     <meta property="og:type" content="website">
     <title>Xerauq — Independent Software Development</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="style.css?v=7">
     <script>(function () { if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && !document.hidden) { document.documentElement.classList.add('xr-intro-active'); window.setTimeout(function () { document.documentElement.classList.remove('xr-intro-active', 'xr-intro-reveal', 'xr-intro-flight'); }, 5500); } })();</script>
     <script defer src="script.js?v=3"></script>
     <script defer src="intro.js?v=6"></script><noscript>
@@ -33,13 +33,13 @@
 
 <body data-logo-intro="true">
     <div class="intro-overlay" id="intro-overlay" aria-hidden="true">
-        <div class="intro-stage"><img class="intro-logo" id="intro-logo" src="assets/XerauqLogo.svg" alt="" width="512"
+        <div class="intro-stage"><img class="intro-logo" id="intro-logo" src="assets/logos/XerauqLogo.svg" alt="" width="512"
                 height="512"></div>
     </div><a class="skip" href="#main">Skip to content</a>
     <header class="header">
         <div class="wrap nav-shell"><a class="brand" href="index.html" aria-label="Xerauq home"><span
                     class="brand-mark "><span class="logo-fallback" aria-hidden="true">X<span>/</span></span><img
-                        src="assets/XerauqLogo.png" alt="" hidden width="96"
+                        src="assets/logos/XerauqLogo.png" alt="" hidden width="96"
                         height="96"></span><span>XERAUQ<small>INDEPENDENT DEVELOPMENT</small></span></a><button
                 class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
                 aria-controls="nav"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -85,7 +85,7 @@
                     <div class="orbit orbit-c"></div>
                     <div class="orbital-cross"></div>
                     <div class="logo-core"><span class="brand-mark hero-logo"><span class="logo-fallback"
-                                aria-hidden="true">X<span>/</span></span><img src="assets/XerauqLogo.png" alt="" hidden
+                                aria-hidden="true">X<span>/</span></span><img src="assets/logos/XerauqLogo.png" alt="" hidden
                                 width="96" height="96"></span></div>
                     <div class="art-caption"><span></span> X E R A U Q <span></span></div>
                     <div class="art-hud bottom"><span>BUILD. REFINE. REPEAT.</span><span>01 / ∞</span></div>
@@ -126,12 +126,11 @@
             <div class="project-grid featured">
                 <article class="project-card accent-green" data-category="apps"
                     data-search="Ledgerlyst A personal budgeting and bill-management companion. Organize your finances, plan paychecks, and track savings in one place. Personal finance Mobile app">
-                    <div class="project-top"><span class="project-icon"><svg class="icon " viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
-                                stroke-linejoin="round" aria-hidden="true">
-                                <rect x="3" y="5" width="18" height="15" rx="3" />
-                                <path d="M3 8V6a3 3 0 0 1 3-3h11m4 7h-6a2 2 0 0 0 0 4h6m-5-2h.01" />
-                            </svg></span><span class="status live"><span></span>Available <small
+                    <div class="project-top"><a class="project-icon ledgerlyst-project-icon"
+                            href="https://ledgerlyst.com/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Ledgerlyst"><img
+                                src="assets/logos/LedgerlystGlass.png" alt="Ledgerlyst" width="76"
+                                height="76"></a><span class="status live"><span></span>Available <small
                                 class="status-improving">/ Still improving</small></span></div>
                     <p class="eyebrow">PERSONAL FINANCE / APP</p>
                     <h3>Ledgerlyst</h3>
@@ -147,23 +146,26 @@
                 </article>
                 <article class="project-card accent-blue" data-category="plugins"
                     data-search="Xerauq Terminal A command-line companion for CodeAssist, bringing terminal workflows, debugging utilities and wireless ADB together. Android CodeAssist">
-                    <div class="project-top"><span class="project-icon"><svg class="icon " viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
-                                stroke-linejoin="round" aria-hidden="true">
-                                <rect x="3" y="4" width="18" height="16" rx="3" />
-                                <path d="m7 9 3 3-3 3m6 0h4" />
-                            </svg></span><span class="status pending"><span></span>Release pending</span></div>
+                    <div class="project-top"><a class="project-icon terminal-project-icon"
+                            href="https://github.com/Xerauq/Xerauq-Terminal/releases" target="_blank"
+                            rel="noopener noreferrer" aria-label="Xerauq Terminal releases on GitHub"><img
+                                src="assets/logos/XerauqTerminal_icon.png" alt="Xerauq Terminal" width="72"
+                                height="72"></a><span class="status live"><span></span>Available</span></div>
                     <p class="eyebrow">DEVELOPER TOOLS / PLUGIN</p>
                     <h3>Xerauq Terminal</h3>
                     <p class="project-description">A command-line companion for CodeAssist, bringing terminal workflows,
                         debugging utilities and wireless ADB together.</p>
                     <div class="tags"><span>Android</span><span>CodeAssist</span></div>
-                    <div class="project-bottom"><span class="pending-link"><svg class="icon " viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
-                                stroke-linejoin="round" aria-hidden="true">
-                                <rect x="5" y="10" width="14" height="11" rx="2" />
-                                <path d="M8 10V7a4 4 0 0 1 8 0m-4 7v3" />
-                            </svg> Not released on GitHub yet</span></div>
+                    <div class="project-bottom"><a class="text-link terminal-release-link"
+                            href="https://github.com/Xerauq/Xerauq-Terminal/releases" target="_blank"
+                            rel="noopener noreferrer"><svg class="icon " viewBox="0 0 24 24" fill="currentColor"
+                                aria-hidden="true">
+                                <path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 .1.64 2.62 3.26 1.88.1-.73.39-1.23.71-1.51-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.16c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z" />
+                            </svg>Download on GitHub<svg class="icon " viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M13 5h6v6m0-6-9 9M19 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5" />
+                            </svg></a></div>
                 </article>
                 <article class="project-card accent-purple" data-category="plugins"
                     data-search="Xerauq Security Settings A focused utility for accessing Android security-related settings and developer workflows from CodeAssist. Android CodeAssist">
@@ -258,7 +260,7 @@
     <footer class="footer">
         <div class="wrap footer-inner">
             <div><a class="brand footer-brand" href="index.html"><span class="brand-mark "><span class="logo-fallback"
-                            aria-hidden="true">X<span>/</span></span><img src="assets/XerauqLogo.png" alt="" hidden
+                            aria-hidden="true">X<span>/</span></span><img src="assets/logos/XerauqLogo.png" alt="" hidden
                             width="96" height="96"></span><span>XERAUQ<small>BEYOND THE IMAGINABLE.</small></span></a>
                 <p>Dream it. Code it. Redefine it.</p>
             </div>

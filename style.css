@@ -987,6 +987,63 @@ h1 {
     height: 27px
 }
 
+.project-icon.terminal-project-icon,
+.project-icon.ledgerlyst-project-icon {
+    position: relative;
+    background: none;
+    border: 0;
+    box-shadow: none;
+    overflow: visible;
+    filter: drop-shadow(0 0 8px #48caff26);
+    transition: filter .25s ease;
+}
+
+.terminal-project-icon img,
+.ledgerlyst-project-icon img {
+    position: absolute;
+    top: 50%;
+    left: -2px;
+    display: block;
+    width: 76px;
+    height: 76px;
+    object-fit: cover;
+    object-position: center bottom;
+    padding-bottom: 4px;
+    background: #000000;
+    border-radius: 0;
+    clip-path: path("M 38 2 C 64 2 74 12 74 38 C 74 64 64 74 38 74 C 12 74 2 64 2 38 C 2 12 12 2 38 2 Z");
+    transform: translateY(-50%);
+}
+
+.terminal-project-icon:hover,
+.terminal-project-icon:focus-visible {
+    filter: drop-shadow(0 0 12px #48caff66);
+}
+
+.project-icon.ledgerlyst-project-icon {
+    filter: drop-shadow(0 0 8px #6fe0b026);
+}
+
+.ledgerlyst-project-icon img {
+    padding-bottom: 0;
+    object-position: center;
+}
+
+.ledgerlyst-project-icon:hover,
+.ledgerlyst-project-icon:focus-visible {
+    filter: drop-shadow(0 0 12px #6fe0b066);
+}
+
+.text-link.terminal-release-link {
+    font-size: 12px;
+    gap: 7px;
+}
+
+.terminal-release-link .icon {
+    width: 14px;
+    height: 14px;
+}
+
 .status {
     display: flex;
     align-items: center;
@@ -2243,6 +2300,29 @@ html.xr-intro-active:not(.xr-intro-flight) body> :not(.intro-overlay) {
     font: inherit;
     background: none;
     white-space: nowrap;
+}
+
+.project-top:has(> .ledgerlyst-project-icon) {
+    container-type: inline-size;
+}
+
+.project-icon.ledgerlyst-project-icon {
+    margin-right: 18px;
+}
+
+.project-top:has(> .ledgerlyst-project-icon) .status:has(.status-improving) {
+    min-width: 0;
+    max-width: calc(100% - 82px);
+    font-size: clamp(6px, calc((100cqi - 112px) / 17), 10px);
+    gap: clamp(3px, 1.5cqi, 6px);
+    padding-inline: clamp(4px, 2cqi, 8px);
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    white-space: nowrap;
+}
+
+.project-top:has(> .ledgerlyst-project-icon) .status span {
+    flex-shrink: 0;
 }
 
 /* ========================================

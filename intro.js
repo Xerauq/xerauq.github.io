@@ -45,7 +45,7 @@
   const onVisibility = () => { if (document.hidden) finish(); };
   const onPreference = e => { if (e.matches) finish(); };
   const onWheel = e => e.preventDefault();
-  const fallback = () => { if (done) return; if (attemptedPNG) { finish(); return; } attemptedPNG = true; logo.src = 'assets/XerauqLogo.png'; };
+  const fallback = () => { if (done) return; if (attemptedPNG) { finish(); return; } attemptedPNG = true; logo.src = 'assets/logos/XerauqLogo.png'; };
   function effectImage(className) {
     const image = document.createElement('img'); image.src = target.currentSrc || target.src; image.alt = ''; image.className = className; image.draggable = false;
     return image;
